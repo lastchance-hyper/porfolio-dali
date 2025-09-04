@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MOHAMED ALI NOUR – Portfolio</title>
+  <meta name="description" content="Replace with a sharp one‑liner about what you do and the value you bring." />
+  <meta name="theme-color" content="#0ea5e9" />
+  <meta property="og:title" content="YOUR NAME – Portfolio" />
+  <meta property="og:description" content="Short value proposition about your work." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://web-developer.com" />
+  <meta property="og:image" content="https://web-developer.com/preview.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='16' fill='%230ea5e9'/><text x='50' y='62' text-anchor='middle' font-size='60' font-family='Arial' fill='white'>Y</text></svg>">
+  <link rel="stylesheet" href="./nour.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-logo" aria-hidden="true">M</span>
+        <span>Mohamed Ali Nour</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#resume">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <button class="btn theme-toggle" id="themeToggle" title="Toggle theme" aria-label="Toggle theme">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero" aria-label="Intro">
+      <div class="hero-card">
+        <div class="pane">
+          <h1>Hi, I’m <span style="color:var(--brand)">Mohamed Ali Nour</span> — a <em>WEB DEV</em> who builds <strong>impactful products</strong>.</h1>
+          <p class="subtitle">I specialize in <strong>WEB DEV</strong> and <strong>WEB DESIGN</strong>, turning complex problems into delightful, accessible experiences.</p>
+          <div class="tags">
+            <span class="chip">JavaScript</span>
+            <span class="chip">TypeScript</span>
+            <span class="chip">UI/UX</span>
+            <span class="chip">Node.js</span>
+            <span class="chip">Data Viz</span>
+          </div>
+          <div class="cta-group" style="margin-top:1rem; display:flex; gap:.6rem; flex-wrap:wrap">
+            <a class="btn" href="#projects">View Projects →</a>
+            <a class="btn" href="./YOUR_RESUME.pdf" download>Download Résumé ⤓</a>
+            <a class="btn" href="mailto:nour_mohamedali@yahoo.com">Hire Me ✉</a>
+          </div>
+        </div>
+        <div class="pane">
+          <figure style="margin:0" class="card">
+            <img src="data:image/png;base64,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" alt="Your workspace or a hero image" loading="lazy" />
+            <figcaption class="meta" style="justify-content:space-between; margin-top:.6rem">
+              <span>Available for freelance</span>
+              <span class="dot" aria-hidden="true"></span>
+              <span>Based in Tunisia</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+    <section id="projects" class="section" aria-label="Projects">
+      <h2>Selected Projects</h2>
+      <p class="lead">Filter by tag or search by name/description to quickly find relevant work.</p>
+
+      <div class="toolbar">
+        <input type="search" id="search" placeholder="Search projects… (e.g., dashboard, ecommerce)" aria-label="Search projects" />
+        <div id="filters" class="tags" aria-label="Project filters">
+          <button class="chip" data-filter="all" aria-pressed="true">All</button>
+          <button class="chip" data-filter="frontend">Frontend</button>
+          <button class="chip" data-filter="backend">Backend</button>
+          <button class="chip" data-filter="fullstack">Full‑stack</button>
+          <button class="chip" data-filter="ml">ML/AI</button>
+          <button class="chip" data-filter="mobile">Mobile</button>
+        </div>
+      </div>
+
+      <div id="projectGrid" class="grid grid-cols-3">
+        <article class="card project" data-tags="frontend" data-title="Analytics Dashboard" data-desc="Real‑time charts with WebSockets and accessibility in mind.">
+          <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?auto=format&fit=crop&w=1200&q=60" alt="Analytics dashboard preview" loading="lazy" />
+          <div>
+            <h3>Analytics Dashboard</h3>
+            <p>Real‑time charts, dark mode, and keyboard navigation; built with vanilla JS.</p>
+          </div>
+          <div class="meta">
+            <span>Frontend</span> • <span>Vanilla JS</span> • <a href="#" class="demo" data-demo="https://example.com">Live</a>
+          </div>
+        </article>
+
+        <article class="card project" data-tags="fullstack" data-title="E‑commerce Platform" data-desc="Headless store with payments, search, and admin.">
+          <img src="https://images.unsplash.com/photo-1515169067865-5387ec356754?auto=format&fit=crop&w=1200&q=60" alt="E‑commerce preview" loading="lazy" />
+          <div>
+            <h3>E‑commerce Platform</h3>
+            <p>Headless architecture with payments, search, and analytics. 99.95% uptime.</p>
+          </div>
+          <div class="meta">
+            <span>Full‑stack</span> • <span>Node</span> • <a href="#" class="demo" data-demo="https://example.com">Live</a>
+          </div>
+        </article>
+
+        <article class="card project" data-tags="ml" data-title="Image Classifier" data-desc="Tiny CNN that runs in browser via WebGL.">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=60" alt="ML preview" loading="lazy" />
+          <div>
+            <h3>Image Classifier</h3>
+            <p>Lightweight CNN in WebGL; 94% top‑1 accuracy on custom dataset.</p>
+          </div>
+          <div class="meta">
+            <span>ML/AI</span> • <span>WebGL</span> • <a href="#" class="demo" data-demo="https://example.com">Live</a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="resume" class="section" aria-label="Experience">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="meta" style="justify-content:space-between">
+            <strong>Senior Frontend Engineer — Company A</strong>
+            <span>2023 — Present</span>
+          </div>
+          <ul>
+            <li>Led migration to accessible, performant design system (Lighthouse 98+).</li>
+            <li>Shipped realtime features that reduced support tickets by 32%.</li>
+            <li>Mentored 4 engineers; introduced visual regression testing.</li>
+          </ul>
+        </div>
+        <div class="timeline-item">
+          <div class="meta" style="justify-content:space-between">
+            <strong>Full‑stack Developer — Company B</strong>
+            <span>2021 — 2023</span>
+          </div>
+          <ul>
+            <li>Built headless commerce APIs; improved checkout conversion by 11%.</li>
+            <li>Implemented CI/CD; deploys down from 25 to 6 minutes.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section id="skills" class="section" aria-label="Skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="skill">
+          <strong>JavaScript / TypeScript</strong>
+          <div class="meter" aria-label="Skill: JavaScript 90%"><i style="width:90%"></i></div>
+        </div>
+        <div class="skill">
+          <strong>React / UI</strong>
+          <div class="meter" aria-label="Skill: React 85%"><i style="width:85%"></i></div>
+        </div>
+        <div class="skill">
+          <strong>Node / APIs</strong>
+          <div class="meter" aria-label="Skill: Node 80%"><i style="width:80%"></i></div>
+        </div>
+        <div class="skill">
+          <strong>Design / Accessibility</strong>
+          <div class="meter" aria-label="Skill: A11y 75%"><i style="width:75%"></i></div>
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="section" aria-label="Contact">
+      <h2>Contact</h2>
+      <p class="lead">Want to build something great together? Drop a note.</p>
+      <form class="contact" action="https://formspree.io/f/your-id" method="POST">
+        <div class="grid grid-cols-2">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" placeholder="YOUR NAME" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="email@company.com" required />
+          </div>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your project…" required></textarea>
+        </div>
+        <button class="btn" type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <div class="meta" style="justify-content:space-between">
+        <span>© <span id="year"></span> Mohamed ali nour</span>
+        <span>START YOUR DREAM FOR BEST FUTURE</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
